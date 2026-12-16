@@ -1,0 +1,8 @@
+__pycache__/
+data/gomez/
+data/sfhe/
+data/ssl_index.json
+models/
+features/
+layouts/
+predictions/

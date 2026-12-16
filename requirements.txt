@@ -1,0 +1,9 @@
+# Versions used for the paper (Python 3.13, CUDA 12.8).
+# PyTorch with CUDA: pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+torchvision==0.26.0
+transformers==5.17.0
+numpy==2.5.2
+pillow==12.3.0
+scipy==1.18.1
+matplotlib==3.11.2
