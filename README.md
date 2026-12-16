@@ -1,7 +1,7 @@
 # Continued Self-Supervised Pretraining for Embryo Stage Recognition
 
-Code for the paper "Continued Self-Supervised Pretraining for Embryo Morphokinetic Stage
-Recognition: A Twelve-Method Benchmark Under One Protocol" (under review).
+Code for the paper "Continued Self-Supervised Pretraining on Unlabelled Embryo Images for
+Time-Lapse Stage Recognition" (under review).
 
 The pipeline continues the self-supervised pretraining of DINOv2-L (DINO, iBOT and KoLeo
 objectives) on unlabelled frames of human embryo time-lapse videos, extracts one frozen feature
